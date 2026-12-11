@@ -1,0 +1,18 @@
+# Evidencia experimental de AeroVis System
+
+La [matriz de trazabilidad](matriz_trazabilidad.md) vincula los requerimientos con su método, evidencia y resultado. Este índice permite localizar los resultados experimentales citados en la tesis y distingue los registros de una ejecución conservada de los resúmenes derivados.
+
+| Evaluación | Evidencia disponible |
+| --- | --- |
+| Prueba 1. Clasificación sobre el conjunto reservado | Los historiales, las métricas y las matrices de confusión de la evaluación de modelos pertenecen al [repositorio de entrenamiento](https://github.com/Hiro-Alter/tg-ml-rocm). |
+| Prueba 1. CLAHE antes de MediaPipe | [Conteos pareados de localización y aciertos](evidencia/prueba_1_detector_rgb_clahe.json) sobre 50 000 fotografías originales. El RGB localizó la mano objetivo en 42 308 imágenes y CLAHE en 40 898. La exactitud del flujo incluye las omisiones. |
+| Prueba 1. Fotografías de gestos ajenos | [Resumen por clase y comando](evidencia/gestos_ajenos_fotografias.json). Hubo 1 832 predicciones elegibles en 3 000 fotografías con el umbral de 0,95, incluidas las omisiones en el denominador. Se evaluó la elegibilidad por imagen. |
+| Prueba 2. Capturas propias | [Registros de la ejecución conservada](../logs/prueba_2_capturas_repeticion_01/) y [guía de evaluación](../tests_future/README.md). Se evaluaron 240 fotografías sin oclusión añadida y 40 con oclusión parcial. |
+| Prueba 2. Margen y umbral | [Cuadrícula sobre 160 fotografías de selección](evidencia/prueba_2_margen_umbral.csv). La comparación con 80 fotografías reservadas sustentó mantener el margen de 0,30 y el umbral de 0,95. |
+| Prueba 2. Medición por etapa | [Resumen de tiempos](evidencia/prueba_2_tiempos_por_etapa.csv) de la repetición con ambos modelos sobre 280 fotografías. Incluye el mejoramiento medido por separado, el dibujo y el total con y sin dibujo. |
+| Prueba 3. Navegación en AirSim | [Indicadores por recorrido](evidencia/prueba_3_recorridos.csv) y [recuentos por tipo de comando](evidencia/prueba_3_comandos.csv). En los cuatro recorridos se contabilizaron 167 solicitudes programadas y 216 ignoradas por el controlador. Una programación registra una decisión del controlador. |
+| Prueba 3. Sesiones guiadas | [Resumen de las sesiones A y B](evidencia/sesiones_guiadas.csv). Con AirSim desconectado se registraron diez solicitudes falsas en 24,101 s de consignas de posturas ajenas, equivalentes a 24,9 por minuto de consigna. En las cuatro transiciones entre gestos válidos no se identificaron solicitudes de una tercera etiqueta. |
+
+La comparación de ResNet18 con entrada RGB y con mejoramiento corresponde a un ensayo separado de las pruebas de CLAHE y de la comparación entre arquitecturas. Esa variante experimental queda fuera del manifiesto de modelos seleccionables de la aplicación.
+
+Los videos originales, las capturas propias con sus anotaciones y los registros detallados de navegación, sesiones guiadas y análisis por imagen forman parte del material para el depósito de Zenodo. El DOI se incorporará cuando el depósito esté disponible.

@@ -1,0 +1,15 @@
+{
+  "imagenes": 50000,
+  "localizacion_pareada": {
+    "both": 39998,
+    "rgb_only": 2310,
+    "clahe_only": 900,
+    "neither": 6792
+  },
+  "aciertos_pareados": {
+    "both": 40216,
+    "rgb_only": 2348,
+    "clahe_only": 970,
+    "neither": 6466
+  }
+}

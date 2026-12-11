@@ -1,0 +1,5 @@
+ejecucion,duracion_s,ciclos,frecuencia_ciclos_hz,solicitudes_programadas,solicitudes_ignoradas,baja_confianza,sin_ROI,rachas_elegibles_breves,mediana_pipeline_con_clasificacion_ms,mediana_clasificador_ms
+1,106.049,1764,16.624391,47,65,32,0,3,52.68,2.9
+2,87.042,1448,16.624158,41,52,16,0,7,52.82,2.97
+3,84.756,1410,16.624192,41,51,23,0,8,52.73,2.98
+4,81.873,1362,16.623307,38,48,16,0,6,52.74,3.0

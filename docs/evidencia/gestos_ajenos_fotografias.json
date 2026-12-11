@@ -1,0 +1,97 @@
+{
+  "clases": {
+    "call": {
+      "n": 500,
+      "deteccion": 463,
+      "roi": 463,
+      "elegibles": 400,
+      "comandos": {
+        "ascend": 2,
+        "backward": 25,
+        "forward": 365,
+        "rotate_yaw": 7,
+        "takeoff": 1
+      }
+    },
+    "four": {
+      "n": 500,
+      "deteccion": 472,
+      "roi": 472,
+      "elegibles": 329,
+      "comandos": {
+        "ascend": 3,
+        "backward": 5,
+        "descend": 1,
+        "forward": 4,
+        "hover": 4,
+        "land": 266,
+        "left": 44,
+        "rotate_yaw": 2
+      }
+    },
+    "grabbing": {
+      "n": 500,
+      "deteccion": 470,
+      "roi": 470,
+      "elegibles": 252,
+      "comandos": {
+        "ascend": 3,
+        "backward": 13,
+        "forward": 13,
+        "land": 159,
+        "left": 12,
+        "right": 3,
+        "rotate_yaw": 3,
+        "takeoff": 46
+      }
+    },
+    "ok": {
+      "n": 500,
+      "deteccion": 482,
+      "roi": 482,
+      "elegibles": 277,
+      "comandos": {
+        "ascend": 1,
+        "backward": 4,
+        "descend": 1,
+        "forward": 2,
+        "hover": 2,
+        "land": 183,
+        "left": 73,
+        "right": 8,
+        "rotate_yaw": 1,
+        "takeoff": 2
+      }
+    },
+    "one": {
+      "n": 500,
+      "deteccion": 457,
+      "roi": 457,
+      "elegibles": 259,
+      "comandos": {
+        "ascend": 180,
+        "backward": 5,
+        "descend": 2,
+        "forward": 7,
+        "left": 7,
+        "rotate_yaw": 57,
+        "takeoff": 1
+      }
+    },
+    "point": {
+      "n": 500,
+      "deteccion": 455,
+      "roi": 455,
+      "elegibles": 315,
+      "comandos": {
+        "ascend": 5,
+        "backward": 16,
+        "descend": 2,
+        "forward": 166,
+        "right": 1,
+        "rotate_yaw": 4,
+        "takeoff": 121
+      }
+    }
+  }
+}

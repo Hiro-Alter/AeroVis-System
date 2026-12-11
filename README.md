@@ -1,6 +1,10 @@
-# Hand Gesture Drone Control
+# AeroVis System
 
 Aplicación de escritorio para Windows orientada al control de un dron virtual en AirSim mediante reconocimiento de gestos estáticos de la mano.
+
+![Demostración de la interfaz de AeroVis System y del reconocimiento de gestos](docs/figures/Demo.gif)
+
+La demostración muestra el reconocimiento en la interfaz con AirSim desconectado.
 
 El flujo principal es:
 
@@ -14,7 +18,7 @@ Cámara RGB -> MediaPipe -> ROI -> mejoramiento -> PyTorch -> gesto -> comando -
 - Interfaz por pestañas: Operación, Configuración, AirSim, Logs y Pruebas.
 - Predicciones visibles en tarjetas de alto contraste y sobre la imagen de cámara.
 - Captura de cámara con OpenCV.
-- Detección de mano y landmarks con MediaPipe.
+- Detección de la mano y sus puntos de referencia con MediaPipe.
 - Extracción de ROI de la mano.
 - Mejoramiento de imagen migrado desde los scripts previos.
 - Inferencia con modelos TorchScript de PyTorch.
@@ -25,8 +29,6 @@ Cámara RGB -> MediaPipe -> ROI -> mejoramiento -> PyTorch -> gesto -> comando -
 - Mapeo gesto-comando desde `config/gesture_commands.json`.
 - Cliente AirSim encapsulado con envío de comandos en segundo plano.
 - Logs CSV por sesión.
-
-WebSocket no forma parte del flujo final.
 
 ## Estructura Principal
 
@@ -49,7 +51,7 @@ tests_future/
 
 ## Modelos
 
-La fuente canónica de modelos es `models/manifest.json`.
+La fuente canónica de modelos es [`models/manifest.json`](models/manifest.json). Las comparaciones experimentales de preparación RGB se describen en el [índice de evidencia](docs/evidencia_experimental.md).
 
 Modelos disponibles:
 
@@ -83,7 +85,7 @@ pip install --no-build-isolation -r requirements-airsim.txt
 
 `requirements-airsim-prereqs.txt` fija `msgpack==0.6.2` porque `msgpack-rpc-python`, usado por AirSim, no es compatible con `msgpack` 1.x.
 
-La configuración de AirSim usa `127.0.0.1:41451` por defecto. Para evitar lag en Unity, los comandos se encolan en segundo plano y `commands.repeat_same_command_s` controla cada cuánto se repite una orden sostenida. Los desplazamientos usan marco del cuerpo del dron (`use_body_frame=true`), por lo que `avanzar` respeta el frente actual después de girar.
+La configuración de AirSim usa `127.0.0.1:41451` por defecto. La aplicación envía los comandos en segundo plano. `commands.repeat_same_command_s` limita con qué frecuencia se solicita el mismo comando y `airsim.motion_refresh_s` fija el intervalo mínimo para que el controlador admita renovar un movimiento activo. Los desplazamientos usan marco del cuerpo del dron (`use_body_frame=true`), por lo que `avanzar` respeta el frente actual después de girar.
 
 Velocidades configurables principales:
 
@@ -121,7 +123,7 @@ python -m src.diagnostics
 
 Las pruebas funcionales con AirSim requieren tener Unity ejecutando el proyecto `DroneDemo`.
 
-Los registros CSV y el resumen de la Prueba 2 están en [la ejecución conservada](logs/prueba_2_capturas_repeticion_01/). El protocolo y el comando de ejecución se describen en [la guía de evaluación](tests_future/README.md).
+Los registros y el protocolo de la Prueba 2 están en [la ejecución conservada](logs/prueba_2_capturas_repeticion_01/) y [la guía de evaluación](tests_future/README.md). El [índice de evidencia experimental](docs/evidencia_experimental.md) localiza los resultados de las demás pruebas y explica qué material acompaña el trabajo de grado.
 
 ## Gestos Y Comandos
 
@@ -140,11 +142,6 @@ El mapeo vigente está en `config/gesture_commands.json`:
 
 ## Documentación
 
-- `ESQUEMA_CONTROL_DRON.md`: máquina de estados y reglas de control del dron.
-- `DOCUMENTO_TECNICO_SOFTWARE.md`: documento maestro.
-- `AGENTS.md`: reglas persistentes para Codex.
-- `docs/diagnostico_repositorio.md`: decisiones de auditoría y limpieza.
-- `docs/arquitectura.md`: separación de responsabilidades.
-- `docs/pipeline_vision.md`: pipeline visual.
-- `docs/integracion_airsim.md`: integración prevista con AirSim.
-- `docs/modulo_pruebas_futuro.md`: pruebas sistemáticas futuras.
+- [Esquema de control](ESQUEMA_CONTROL_DRON.md), con la máquina de estados y los criterios de admisión de órdenes.
+- [Matriz de trazabilidad](docs/matriz_trazabilidad.md), con los requerimientos, métodos, evidencias y resultados de verificación.
+- [Evidencia experimental](docs/evidencia_experimental.md), con los resultados de apoyo para las pruebas documentadas.
