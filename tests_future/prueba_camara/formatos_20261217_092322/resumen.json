@@ -1,0 +1,58 @@
+[
+  {
+    "formato": "YUY2",
+    "fps_solicitados": 30,
+    "fps_declarados": 30.00003000003,
+    "ancho": 640.0,
+    "alto": 480.0,
+    "exposicion": -5.0,
+    "auto": -1.0,
+    "backend": "DSHOW",
+    "serie": 1,
+    "periodo_ms": 60.16008700000384,
+    "iguales": 0,
+    "hz": 16.62231638727411
+  },
+  {
+    "formato": "MJPG",
+    "fps_solicitados": 30,
+    "fps_declarados": 30.00003000003,
+    "ancho": 640.0,
+    "alto": 480.0,
+    "exposicion": -5.0,
+    "auto": -1.0,
+    "backend": "DSHOW",
+    "serie": 2,
+    "periodo_ms": 60.16020999999455,
+    "iguales": 0,
+    "hz": 16.622282402273704
+  },
+  {
+    "formato": "MJPG",
+    "fps_solicitados": 30,
+    "fps_declarados": 30.00003000003,
+    "ancho": 640.0,
+    "alto": 480.0,
+    "exposicion": -5.0,
+    "auto": -1.0,
+    "backend": "DSHOW",
+    "serie": 3,
+    "periodo_ms": 60.15966599999956,
+    "iguales": 0,
+    "hz": 16.622432710979602
+  },
+  {
+    "formato": "YUY2",
+    "fps_solicitados": 30,
+    "fps_declarados": 30.00003000003,
+    "ancho": 640.0,
+    "alto": 480.0,
+    "exposicion": -5.0,
+    "auto": -1.0,
+    "backend": "DSHOW",
+    "serie": 4,
+    "periodo_ms": 60.1599780000106,
+    "iguales": 0,
+    "hz": 16.622346504179635
+  }
+]
