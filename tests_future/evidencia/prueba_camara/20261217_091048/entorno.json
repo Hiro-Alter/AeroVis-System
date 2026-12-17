@@ -1,0 +1,86 @@
+{
+  "opencv": "4.12.0",
+  "mp": "0.10.14",
+  "torch": "2.4.1+cpu",
+  "python": "3.10.9 (tags/v3.10.9:1dd9be6, Dec  6 2022, 20:01:21) [MSC v.1934 64 bit (AMD64)]",
+  "config": {
+    "app": {
+      "language": "es",
+      "theme_accent": "#d97706",
+      "theme_mode": "light",
+      "window_title": "AeroVis System"
+    },
+    "camera": {
+      "default_index": 0,
+      "probe_count": 5,
+      "mirror": true,
+      "frame_interval_ms": 10
+    },
+    "vision": {
+      "hand_padding": 0.3,
+      "min_detection_confidence": 0.5,
+      "min_tracking_confidence": 0.5,
+      "max_num_hands": 1,
+      "min_roi_size_px": 5
+    },
+    "models": {
+      "manifest": "models/manifest.json",
+      "default": "resnet18"
+    },
+    "inference": {
+      "preferred_device": "directml",
+      "fallback_device": "cpu",
+      "min_confidence": 0.95
+    },
+    "commands": {
+      "mapping": "config/gesture_commands.json",
+      "stability_frames": 5,
+      "send_rate_hz": 2.0,
+      "repeat_same_command_s": 1.0,
+      "no_hand_behavior": "detener",
+      "low_confidence_behavior": "detener"
+    },
+    "airsim": {
+      "enabled": true,
+      "ip": "127.0.0.1",
+      "port": 41451,
+      "timeout_s": 5.0,
+      "vehicle_name": "",
+      "forward_speed_mps": 3.5,
+      "lateral_speed_mps": 3.0,
+      "vertical_speed_mps": 2.2,
+      "yaw_rate_deg_s": 45.0,
+      "movement_duration_s": 2.5,
+      "motion_refresh_s": 2.0,
+      "use_body_frame": true
+    },
+    "logs": {
+      "directory": "tests_future/evidencia/prueba_camara/20261217_091048"
+    }
+  },
+  "sha256": {
+    "src/runtime/recognition_worker.py": "8fb581f8d04348044cec62df34e1491ea0741085718e9e16880cd6d5dc0c5652",
+    "src/vision/hand_landmarks.py": "c287c45ff716bede67928723aca752ef3a3d8b76fcd654976924e25ee61ae2ca",
+    "src/vision/camera.py": "9e7d1d1e7ba401038e9d643c8cf321e3eb894abdae5adbb23ddf2c9d7de8793e",
+    "config/app_config.json": "5f558a0a913aa2b295d653ee10f846c68390c1d50a0be6536ff925d3c871b105"
+  },
+  "camara_A": [
+    [
+      480,
+      640,
+      3
+    ],
+    "DSHOW",
+    844715353
+  ],
+  "device": "DirectML activo",
+  "camara_B": [
+    [
+      480,
+      640,
+      3
+    ],
+    "DSHOW",
+    844715353
+  ]
+}

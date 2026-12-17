@@ -1,0 +1,173 @@
+{
+  "ids_sha256": "f9b7abce4808b346ab91867b4a678652d388d07331eda9648e9769dd717c32cb",
+  "gamma": 2,
+  "n": 1000,
+  "subjects": 665,
+  "per_class": {
+    "peace_inverted": 100,
+    "stop": 100,
+    "rock": 100,
+    "two_up": 100,
+    "two_up_inverted": 100,
+    "peace": 100,
+    "fist": 100,
+    "palm": 100,
+    "dislike": 100,
+    "like": 100
+  },
+  "method": {
+    "bootstrap_replicates": 10000,
+    "bootstrap_seed": 42,
+    "unit": "subject"
+  },
+  "metrics": {
+    "found": {
+      "original": {
+        "rgb": 921,
+        "clahe": 886,
+        "rgb_only": 40,
+        "clahe_only": 5,
+        "n": 1000,
+        "subjects": 665,
+        "mean_difference": -0.035,
+        "subject_bootstrap_ci95": [
+          -0.048039666786960186,
+          -0.022563725490196085
+        ]
+      },
+      "dark": {
+        "rgb": 895,
+        "clahe": 869,
+        "rgb_only": 38,
+        "clahe_only": 12,
+        "n": 1000,
+        "subjects": 665,
+        "mean_difference": -0.026,
+        "subject_bootstrap_ci95": [
+          -0.039921131098458816,
+          -0.012269938650306749
+        ]
+      },
+      "dark_minus_original_effect": {
+        "n": 1000,
+        "subjects": 665,
+        "mean_difference": 0.009,
+        "subject_bootstrap_ci95": [
+          -0.007960397217101742,
+          0.02584621751562337
+        ]
+      }
+    },
+    "target": {
+      "original": {
+        "rgb": 858,
+        "clahe": 812,
+        "rgb_only": 61,
+        "clahe_only": 15,
+        "n": 1000,
+        "subjects": 665,
+        "mean_difference": -0.046,
+        "subject_bootstrap_ci95": [
+          -0.06275044571468787,
+          -0.029411019727039762
+        ]
+      },
+      "dark": {
+        "rgb": 839,
+        "clahe": 808,
+        "rgb_only": 45,
+        "clahe_only": 14,
+        "n": 1000,
+        "subjects": 665,
+        "mean_difference": -0.031,
+        "subject_bootstrap_ci95": [
+          -0.04605936540429888,
+          -0.016276290433301085
+        ]
+      },
+      "dark_minus_original_effect": {
+        "n": 1000,
+        "subjects": 665,
+        "mean_difference": 0.015,
+        "subject_bootstrap_ci95": [
+          -0.004926351518923939,
+          0.035211267605633804
+        ]
+      }
+    },
+    "correct": {
+      "original": {
+        "rgb": 860,
+        "clahe": 813,
+        "rgb_only": 63,
+        "clahe_only": 16,
+        "n": 1000,
+        "subjects": 665,
+        "mean_difference": -0.047,
+        "subject_bootstrap_ci95": [
+          -0.06391752577319587,
+          -0.0303336456402027
+        ]
+      },
+      "dark": {
+        "rgb": 839,
+        "clahe": 807,
+        "rgb_only": 47,
+        "clahe_only": 15,
+        "n": 1000,
+        "subjects": 665,
+        "mean_difference": -0.032,
+        "subject_bootstrap_ci95": [
+          -0.04762020566981656,
+          -0.016765285996055226
+        ]
+      },
+      "dark_minus_original_effect": {
+        "n": 1000,
+        "subjects": 665,
+        "mean_difference": 0.015,
+        "subject_bootstrap_ci95": [
+          -0.005139409723696839,
+          0.03553312019883645
+        ]
+      }
+    },
+    "eligible_correct": {
+      "original": {
+        "rgb": 852,
+        "clahe": 803,
+        "rgb_only": 66,
+        "clahe_only": 17,
+        "n": 1000,
+        "subjects": 665,
+        "mean_difference": -0.049,
+        "subject_bootstrap_ci95": [
+          -0.06620686824366522,
+          -0.03216366922330953
+        ]
+      },
+      "dark": {
+        "rgb": 828,
+        "clahe": 799,
+        "rgb_only": 46,
+        "clahe_only": 17,
+        "n": 1000,
+        "subjects": 665,
+        "mean_difference": -0.029,
+        "subject_bootstrap_ci95": [
+          -0.044221105527638194,
+          -0.014056224899598393
+        ]
+      },
+      "dark_minus_original_effect": {
+        "n": 1000,
+        "subjects": 665,
+        "mean_difference": 0.02,
+        "subject_bootstrap_ci95": [
+          -0.0009871668311944718,
+          0.04083665338645418
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "model_a": {
+    "checkpoint": "checkpoints/resnet18_two_stage/best_model.pth",
+    "test": "data/test",
+    "accuracy": 0.99714,
+    "accuracy_wilson_ci95": [
+      0.9966321860982931,
+      0.9975714300566901
+    ]
+  },
+  "model_b": {
+    "checkpoint": "checkpoints/resnet18_roi_raw/best_model.pth",
+    "test": "dataset/imagefolder_roi_raw/test",
+    "accuracy": 0.99786,
+    "accuracy_wilson_ci95": [
+      0.9974149200745414,
+      0.998228585454927
+    ]
+  },
+  "class_names": [
+    "dislike",
+    "fist",
+    "like",
+    "palm",
+    "peace",
+    "peace_inverted",
+    "rock",
+    "stop",
+    "two_up",
+    "two_up_inverted"
+  ],
+  "samples": 50000,
+  "both_correct": 49803,
+  "only_a_correct": 54,
+  "only_b_correct": 90,
+  "both_incorrect": 53,
+  "accuracy_difference_b_minus_a_percentage_points": 0.072,
+  "mcnemar_exact_two_sided_p_value": 0.0033938840635732094,
+  "subject_bootstrap": {
+    "subjects": 1587,
+    "subjects_with_multiple_images": 1193,
+    "resamples": 10000,
+    "seed": 42,
+    "ci95_accuracy_difference_percentage_points": [
+      0.023218146643364114,
+      0.11942558470724408
+    ]
+  }
+}

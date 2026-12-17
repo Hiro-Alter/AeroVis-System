@@ -12,7 +12,16 @@ La [matriz de trazabilidad](matriz_trazabilidad.md) vincula los requerimientos c
 | Prueba 2. Medición por etapa | [Resumen de tiempos](evidencia/prueba_2_tiempos_por_etapa.csv) de la repetición con ambos modelos sobre 280 fotografías. Incluye el mejoramiento medido por separado, el dibujo y el total con y sin dibujo. |
 | Prueba 3. Navegación en AirSim | [Indicadores por recorrido](evidencia/prueba_3_recorridos.csv) y [recuentos por tipo de comando](evidencia/prueba_3_comandos.csv). En los cuatro recorridos se contabilizaron 167 solicitudes programadas y 216 ignoradas por el controlador. Una programación registra una decisión del controlador. |
 | Prueba 3. Sesiones guiadas | [Resumen de las sesiones A y B](evidencia/sesiones_guiadas.csv). Con AirSim desconectado se registraron diez solicitudes falsas en 24,101 s de consignas de posturas ajenas, equivalentes a 24,9 por minuto de consigna. En las cuatro transiciones entre gestos válidos no se identificaron solicitudes de una tercera etiqueta. |
+| Prueba complementaria de adquisición | [Protocolo y resultados](../tests_future/evidencia/prueba_camara/README.md), [captura aislada](../tests_future/evidencia/prueba_camara/formatos_20261217_092322/resumen.json), [ciclos YUY2 y reproducción en memoria](../tests_future/evidencia/prueba_camara/20261217_091048/ciclos.csv) y [ciclos MJPEG](../tests_future/evidencia/prueba_camara/mjpeg_20261217_092426/ciclos.csv). |
 
-La comparación de ResNet18 con entrada RGB y con mejoramiento corresponde a un ensayo separado de las pruebas de CLAHE y de la comparación entre arquitecturas. Esa variante experimental queda fuera del manifiesto de modelos seleccionables de la aplicación.
+La [comparación de ResNet18 con entrada RGB y con mejoramiento](../tests_future/evidencia/oe2_resnet18/README.md) corresponde a un ensayo separado de las [pruebas de CLAHE](../tests_future/evidencia/oe2_detector/README.md) y de la comparación entre arquitecturas. Esa variante experimental queda fuera del manifiesto de modelos seleccionables de la aplicación.
 
 Los videos originales, las capturas propias con sus anotaciones y los registros detallados de navegación, sesiones guiadas y análisis por imagen forman parte del material para el depósito de Zenodo. El DOI se incorporará cuando el depósito esté disponible.
+
+## Frecuencia de adquisición y tiempo de decisión
+
+En los cuatro recorridos se registraron 16,62 ciclos/s. Las cinco predicciones consecutivas exigidas para programar una orden abarcan cuatro intervalos. Con el periodo medio de 60,15 ms, esos intervalos suman unos 241 ms, próximos a los 239 ms medidos en las 50 órdenes nuevas. El tiempo de decisión termina al programar la orden y excluye la respuesta del simulador.
+
+En una prueba posterior a 640 × 480 píxeles se solicitaron 30 cuadros/s y la captura aislada entregó 16,62 cuadros/s tanto en YUY2 como en MJPEG. Con ResNet18 y AirSim desconectado, al retirar la pausa de 10 ms en MJPEG, la lectura pasó de 32,28 a 42,24 ms y la frecuencia se mantuvo en unos 16,6 ciclos/s. Al procesar en memoria los mismos 300 fotogramas medidos de la sesión YUY2 con el seguimiento de MediaPipe activo, se alcanzaron 55,84 ciclos/s.
+
+Los resultados indican que la adquisición limitó la frecuencia en el equipo ensayado. El ensayo no aisló el aporte del sensor, la exposición o el controlador. Para [recalcular las medidas](../tests_future/recalcular_camara.py) desde la raíz, ejecute `python -m tests_future.recalcular_camara`.

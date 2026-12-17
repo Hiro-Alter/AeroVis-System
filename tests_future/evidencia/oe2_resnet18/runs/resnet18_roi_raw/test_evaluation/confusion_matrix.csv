@@ -1,0 +1,11 @@
+actual/predicted,dislike,fist,like,palm,peace,peace_inverted,rock,stop,two_up,two_up_inverted
+dislike,5000,0,0,0,0,0,0,0,0,0
+fist,1,4999,0,0,0,0,0,0,0,0
+like,0,0,4996,0,0,0,1,1,0,2
+palm,1,0,0,4983,1,0,0,15,0,0
+peace,0,1,0,0,4988,4,2,1,4,0
+peace_inverted,0,0,0,0,8,4982,0,2,0,8
+rock,1,0,1,1,2,1,4993,0,1,0
+stop,0,0,0,11,0,0,0,4989,0,0
+two_up,0,1,0,0,14,0,1,4,4973,7
+two_up_inverted,0,0,2,0,0,7,0,0,1,4990

@@ -1,0 +1,12 @@
+﻿group,n,valid_rois,mejorada_correct,mejorada_eligible,mejorada_eligible_correct,rgb_correct,rgb_eligible,rgb_eligible_correct,only_mejorada_correct,only_rgb_correct,mcnemar_exact_correct_p_descriptive,only_mejorada_eligible_correct,only_rgb_eligible_correct,mcnemar_exact_eligible_correct_p_descriptive
+base_all,240,240,239,238,237,239,240,239,0,0,1,0,2,0.5
+base_simple_lit,60,60,60,60,60,60,60,60,0,0,1,0,0,1
+base_busy_lit,60,60,60,59,59,60,60,60,0,0,1,0,1,1
+base_simple_dim,60,60,60,60,60,60,60,60,0,0,1,0,0,1
+base_busy_dim,60,60,59,59,58,59,60,59,0,0,1,0,1,1
+paired_base_all,40,40,40,39,39,40,40,40,0,0,1,0,1,1
+partial_all,40,35,31,33,30,32,33,31,0,1,1,0,1,1
+paired_base_common_roi,35,35,35,34,34,35,35,35,0,0,1,0,1,1
+partial_common_roi,35,35,31,33,30,32,33,31,0,1,1,0,1,1
+base_lit,120,120,120,119,119,120,120,120,0,0,1,0,1,1
+base_dim,120,120,119,119,118,119,120,119,0,0,1,0,1,1

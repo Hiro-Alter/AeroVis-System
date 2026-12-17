@@ -1,0 +1,4 @@
+# Preserve source bytes for the provenance hashes.
+*.csv -text
+*.json -text
+*.yaml -text

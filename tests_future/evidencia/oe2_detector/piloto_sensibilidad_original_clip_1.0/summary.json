@@ -1,0 +1,108 @@
+{
+  "all": {
+    "n": 24,
+    "target": {
+      "both": 22,
+      "rgb_only": 0,
+      "clahe_only": 1,
+      "neither": 1
+    },
+    "correct": {
+      "both": 22,
+      "rgb_only": 0,
+      "clahe_only": 1,
+      "neither": 1
+    },
+    "eligible_correct": {
+      "both": 22,
+      "rgb_only": 0,
+      "clahe_only": 1,
+      "neither": 1
+    },
+    "rgb": {
+      "contrast_ms": {
+        "n": 24,
+        "median": 0.00019999424694105983,
+        "p95": 0.00028500217013061025
+      },
+      "detector_ms": {
+        "n": 24,
+        "median": 31.932800000504358,
+        "p95": 35.90717499973834
+      },
+      "roi_ms": {
+        "n": 24,
+        "median": 0.05699999746866524,
+        "p95": 0.08713499955774749
+      },
+      "prediction_ms": {
+        "n": 24,
+        "median": 4.78300000395393,
+        "p95": 5.423179998615524
+      },
+      "total_ms": {
+        "n": 24,
+        "median": 36.88390000388608,
+        "p95": 41.366674997698276
+      },
+      "roi_rectangular": 0,
+      "roi_touches_border": 0,
+      "roi_adjusted": 0,
+      "ambiguous": 0
+    },
+    "clahe": {
+      "contrast_ms": {
+        "n": 24,
+        "median": 11.37774999733665,
+        "p95": 12.923000002047047
+      },
+      "detector_ms": {
+        "n": 24,
+        "median": 31.53119999842602,
+        "p95": 35.63724500017997
+      },
+      "roi_ms": {
+        "n": 24,
+        "median": 0.05714999861083925,
+        "p95": 0.074734995723702
+      },
+      "prediction_ms": {
+        "n": 24,
+        "median": 4.728200001409277,
+        "p95": 5.596824996973736
+      },
+      "total_ms": {
+        "n": 24,
+        "median": 47.46635000265087,
+        "p95": 52.94681499617582
+      },
+      "roi_rectangular": 0,
+      "roi_touches_border": 0,
+      "roi_adjusted": 0,
+      "ambiguous": 0
+    },
+    "geometry_common": {
+      "localization_iou": {
+        "n": 22,
+        "median": -0.003989684404226812,
+        "p95": 0.022076546337597498
+      },
+      "crop_iou": {
+        "n": 22,
+        "median": 0.0014981856750274636,
+        "p95": 0.02077403789803751
+      },
+      "coverage": {
+        "n": 22,
+        "median": 0.0,
+        "p95": 0.01481542898082549
+      },
+      "points_inside": {
+        "n": 22,
+        "median": 0.0,
+        "p95": 0.0
+      }
+    },
+    "reference_reconstructed_correct": 24
+  }
+}

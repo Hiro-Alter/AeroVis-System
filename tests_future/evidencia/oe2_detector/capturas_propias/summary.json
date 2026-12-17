@@ -1,0 +1,390 @@
+{
+  "all": {
+    "n": 280,
+    "found": {
+      "both": 269,
+      "rgb_only": 6,
+      "clahe_only": 0,
+      "neither": 5
+    },
+    "correct": {
+      "both": 264,
+      "rgb_only": 6,
+      "clahe_only": 0,
+      "neither": 10
+    },
+    "eligible_correct": {
+      "both": 261,
+      "rgb_only": 6,
+      "clahe_only": 0,
+      "neither": 13
+    },
+    "rgb": {
+      "contrast_ms": {
+        "n": 280,
+        "median": 0.000200001522898674,
+        "p95": 0.0005050034815212723
+      },
+      "detector_ms": {
+        "n": 280,
+        "median": 27.33059999809484,
+        "p95": 30.89746999939962
+      },
+      "roi_ms": {
+        "n": 280,
+        "median": 0.044699998397845775,
+        "p95": 0.056630001563462436
+      },
+      "prediction_ms": {
+        "n": 280,
+        "median": 4.297900002711685,
+        "p95": 4.932455002199276
+      },
+      "total_ms": {
+        "n": 280,
+        "median": 31.65629999784869,
+        "p95": 35.28786499555281
+      },
+      "roi_rectangular": 0,
+      "roi_touches_border": 0,
+      "roi_adjusted": 0,
+      "ambiguous": 0
+    },
+    "clahe": {
+      "contrast_ms": {
+        "n": 280,
+        "median": 3.3524999998917338,
+        "p95": 3.7263299978803843
+      },
+      "detector_ms": {
+        "n": 280,
+        "median": 27.475149996462278,
+        "p95": 31.28214499738533
+      },
+      "roi_ms": {
+        "n": 280,
+        "median": 0.04359999729786068,
+        "p95": 0.055910003356984816
+      },
+      "prediction_ms": {
+        "n": 280,
+        "median": 4.239350000716513,
+        "p95": 4.886610004541581
+      },
+      "total_ms": {
+        "n": 280,
+        "median": 35.2674499990826,
+        "p95": 39.15309000003617
+      },
+      "roi_rectangular": 0,
+      "roi_touches_border": 0,
+      "roi_adjusted": 0,
+      "ambiguous": 0
+    },
+    "geometry_common": {
+      "localization_iou": {
+        "n": 0
+      },
+      "crop_iou": {
+        "n": 0
+      },
+      "coverage": {
+        "n": 0
+      },
+      "points_inside": {
+        "n": 0
+      }
+    }
+  },
+  "lit": {
+    "n": 120,
+    "found": {
+      "both": 120,
+      "rgb_only": 0,
+      "clahe_only": 0,
+      "neither": 0
+    },
+    "correct": {
+      "both": 120,
+      "rgb_only": 0,
+      "clahe_only": 0,
+      "neither": 0
+    },
+    "eligible_correct": {
+      "both": 119,
+      "rgb_only": 0,
+      "clahe_only": 0,
+      "neither": 1
+    },
+    "rgb": {
+      "contrast_ms": {
+        "n": 120,
+        "median": 0.000200001522898674,
+        "p95": 0.000600004568696022
+      },
+      "detector_ms": {
+        "n": 120,
+        "median": 27.14275000107591,
+        "p95": 30.67640499866684
+      },
+      "roi_ms": {
+        "n": 120,
+        "median": 0.04364999767858535,
+        "p95": 0.0534099992364645
+      },
+      "prediction_ms": {
+        "n": 120,
+        "median": 4.35875000039232,
+        "p95": 4.883714997413335
+      },
+      "total_ms": {
+        "n": 120,
+        "median": 31.56969999690773,
+        "p95": 34.92359000010765
+      },
+      "roi_rectangular": 0,
+      "roi_touches_border": 0,
+      "roi_adjusted": 0,
+      "ambiguous": 0
+    },
+    "clahe": {
+      "contrast_ms": {
+        "n": 120,
+        "median": 3.3518999989610165,
+        "p95": 3.6181399973429507
+      },
+      "detector_ms": {
+        "n": 120,
+        "median": 27.433499995822785,
+        "p95": 31.298135002725758
+      },
+      "roi_ms": {
+        "n": 120,
+        "median": 0.042150000808760524,
+        "p95": 0.05339999916031957
+      },
+      "prediction_ms": {
+        "n": 120,
+        "median": 4.288149997591972,
+        "p95": 4.911529998935293
+      },
+      "total_ms": {
+        "n": 120,
+        "median": 35.44965000037337,
+        "p95": 39.24416000045312
+      },
+      "roi_rectangular": 0,
+      "roi_touches_border": 0,
+      "roi_adjusted": 0,
+      "ambiguous": 0
+    },
+    "geometry_common": {
+      "localization_iou": {
+        "n": 0
+      },
+      "crop_iou": {
+        "n": 0
+      },
+      "coverage": {
+        "n": 0
+      },
+      "points_inside": {
+        "n": 0
+      }
+    }
+  },
+  "dim": {
+    "n": 120,
+    "found": {
+      "both": 116,
+      "rgb_only": 4,
+      "clahe_only": 0,
+      "neither": 0
+    },
+    "correct": {
+      "both": 114,
+      "rgb_only": 5,
+      "clahe_only": 0,
+      "neither": 1
+    },
+    "eligible_correct": {
+      "both": 113,
+      "rgb_only": 5,
+      "clahe_only": 0,
+      "neither": 2
+    },
+    "rgb": {
+      "contrast_ms": {
+        "n": 120,
+        "median": 0.000200001522898674,
+        "p95": 0.0004999968950869516
+      },
+      "detector_ms": {
+        "n": 120,
+        "median": 27.474099999380996,
+        "p95": 30.801774998690234
+      },
+      "roi_ms": {
+        "n": 120,
+        "median": 0.04585000351653434,
+        "p95": 0.06102999905124307
+      },
+      "prediction_ms": {
+        "n": 120,
+        "median": 4.243399998813402,
+        "p95": 4.993699997430667
+      },
+      "total_ms": {
+        "n": 120,
+        "median": 31.83954999622074,
+        "p95": 35.54583500008448
+      },
+      "roi_rectangular": 0,
+      "roi_touches_border": 0,
+      "roi_adjusted": 0,
+      "ambiguous": 0
+    },
+    "clahe": {
+      "contrast_ms": {
+        "n": 120,
+        "median": 3.3555999980308115,
+        "p95": 3.8162749962793896
+      },
+      "detector_ms": {
+        "n": 120,
+        "median": 27.463449998322176,
+        "p95": 31.155159999980242
+      },
+      "roi_ms": {
+        "n": 120,
+        "median": 0.04454999725567177,
+        "p95": 0.056575001144665286
+      },
+      "prediction_ms": {
+        "n": 120,
+        "median": 4.218600002786843,
+        "p95": 4.846399998132256
+      },
+      "total_ms": {
+        "n": 120,
+        "median": 35.018000002310146,
+        "p95": 39.03029000466631
+      },
+      "roi_rectangular": 0,
+      "roi_touches_border": 0,
+      "roi_adjusted": 0,
+      "ambiguous": 0
+    },
+    "geometry_common": {
+      "localization_iou": {
+        "n": 0
+      },
+      "crop_iou": {
+        "n": 0
+      },
+      "coverage": {
+        "n": 0
+      },
+      "points_inside": {
+        "n": 0
+      }
+    }
+  },
+  "partial": {
+    "n": 40,
+    "found": {
+      "both": 33,
+      "rgb_only": 2,
+      "clahe_only": 0,
+      "neither": 5
+    },
+    "correct": {
+      "both": 30,
+      "rgb_only": 1,
+      "clahe_only": 0,
+      "neither": 9
+    },
+    "eligible_correct": {
+      "both": 29,
+      "rgb_only": 1,
+      "clahe_only": 0,
+      "neither": 10
+    },
+    "rgb": {
+      "contrast_ms": {
+        "n": 40,
+        "median": 0.0002999986463692039,
+        "p95": 0.0004100031219422812
+      },
+      "detector_ms": {
+        "n": 40,
+        "median": 27.40685000026133,
+        "p95": 31.48010000222712
+      },
+      "roi_ms": {
+        "n": 40,
+        "median": 0.043449999793665484,
+        "p95": 0.052905001575709314
+      },
+      "prediction_ms": {
+        "n": 40,
+        "median": 4.116750002140179,
+        "p95": 4.5157500015193355
+      },
+      "total_ms": {
+        "n": 40,
+        "median": 31.449899997824105,
+        "p95": 35.17398000403773
+      },
+      "roi_rectangular": 0,
+      "roi_touches_border": 0,
+      "roi_adjusted": 0,
+      "ambiguous": 0
+    },
+    "clahe": {
+      "contrast_ms": {
+        "n": 40,
+        "median": 3.356450000865152,
+        "p95": 3.6006150043249363
+      },
+      "detector_ms": {
+        "n": 40,
+        "median": 27.620450000540586,
+        "p95": 30.978644996866933
+      },
+      "roi_ms": {
+        "n": 40,
+        "median": 0.040449998778058216,
+        "p95": 0.05113500046718397
+      },
+      "prediction_ms": {
+        "n": 40,
+        "median": 4.09754999782308,
+        "p95": 4.674389996944228
+      },
+      "total_ms": {
+        "n": 40,
+        "median": 34.914899995783344,
+        "p95": 38.39385500141361
+      },
+      "roi_rectangular": 0,
+      "roi_touches_border": 0,
+      "roi_adjusted": 0,
+      "ambiguous": 0
+    },
+    "geometry_common": {
+      "localization_iou": {
+        "n": 0
+      },
+      "crop_iou": {
+        "n": 0
+      },
+      "coverage": {
+        "n": 0
+      },
+      "points_inside": {
+        "n": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "status": "complete",
+  "scope": "Capturas de un solo participante. McNemar por imagen, descriptivo.",
+  "device": "directml",
+  "torch_device": "privateuseone:0",
+  "python": "3.10.9",
+  "package_versions": {
+    "torch": "2.4.1",
+    "mediapipe": "0.10.14",
+    "opencv-python": "4.12.0.88",
+    "numpy": "2.2.6"
+  },
+  "model_sha256": {
+    "resnet18": "243de68eee13c4787390cb218fab77a1b7d621f588e874b152303f6aa68c1fbb",
+    "resnet18_roi_raw": "ace9bb703816b90f68df2c74992745311fccbbd4f9de84ef4366dc318a5372d5"
+  },
+  "annotations_sha256": "18b08b298f3779579ec04d1d0047d447f7f63e4ae935fd95d32e4ac66482ac1d",
+  "config_sha256": "5f558a0a913aa2b295d653ee10f846c68390c1d50a0be6536ff925d3c871b105",
+  "historical_predictions_sha256": "d31afb97fbdad90bc0ad8a8abc1a9fa4f97f0eca179bac7ea9409454bec3a777",
+  "evaluator_sha256": "17be518ff290ae0cd818dc511d33c606834c787e0035ce090feb0c6d7ab0cea3",
+  "mirror": true,
+  "margin": 0.3,
+  "threshold": 0.95,
+  "warmup_rois": 3,
+  "historical_parity": {
+    "images": 280,
+    "matched_roi_and_label": 280,
+    "max_confidence_difference": 0.0
+  }
+}

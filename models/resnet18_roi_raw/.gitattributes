@@ -1,0 +1,3 @@
+# Preserve source bytes for the provenance hashes.
+labels.txt -text
+metadata.json -text

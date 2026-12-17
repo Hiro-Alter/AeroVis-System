@@ -1,0 +1,25 @@
+{
+  "split": "val",
+  "images": "dataset/hagridv2_val_piloto_oe2",
+  "n": 24,
+  "clip_limit": 1.0,
+  "tile_grid": 8,
+  "match_iou": 0.1,
+  "brightness_hsv_v": [],
+  "model_sha256": "243de68eee13c4787390cb218fab77a1b7d621f588e874b152303f6aa68c1fbb",
+  "config_sha256": "5f558a0a913aa2b295d653ee10f846c68390c1d50a0be6536ff925d3c871b105",
+  "annotation_hashes": {
+    "annotations/fist": "e336ed0731d87f76a4641a67511ef280f8b15619a8931c3f0ff4f7e2cea8184c",
+    "annotations_ROI_224/fist": "b425598f6e2f2ebd3e54da834949eb525e775f90fed2f4b137edf7efd050b235",
+    "annotations/like": "3f5e8e0d1758621d9f0b6292835412a76a638a0160da9bde1446e1d77b3355fe",
+    "annotations_ROI_224/like": "9bd55dce398403da609492336cc46711df07c4a8a9c45c037b2d76fc5f260d37",
+    "annotations/palm": "834722d2974e00da1beabf89e1dc0998d3f8f441c5d56522fd83b52635cf2a48",
+    "annotations_ROI_224/palm": "9e8a24fb360671fed5fb06dba7cfd97a5802da0a24eaf9bf850afbf81027689b"
+  },
+  "device": "privateuseone:0",
+  "dark_gamma": 2.0,
+  "ids_sha256": null,
+  "historical_predictions_sha256": null,
+  "mediapipe": "0.10.14",
+  "opencv": "4.12.0"
+}

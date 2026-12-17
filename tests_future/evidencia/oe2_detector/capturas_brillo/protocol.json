@@ -1,0 +1,21 @@
+{
+  "split": "own",
+  "images": "dataset/capturas_propias",
+  "n": 280,
+  "clip_limit": null,
+  "tile_grid": null,
+  "match_iou": 0.1,
+  "brightness_hsv_v": [
+    30,
+    60
+  ],
+  "model_sha256": "243de68eee13c4787390cb218fab77a1b7d621f588e874b152303f6aa68c1fbb",
+  "config_sha256": "5f558a0a913aa2b295d653ee10f846c68390c1d50a0be6536ff925d3c871b105",
+  "annotation_hashes": {},
+  "device": "privateuseone:0",
+  "dark_gamma": null,
+  "ids_sha256": null,
+  "historical_predictions_sha256": null,
+  "mediapipe": "0.10.14",
+  "opencv": "4.12.0"
+}

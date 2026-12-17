@@ -1,0 +1,109 @@
+{
+  "all": {
+    "n": 50000,
+    "target": {
+      "both": 39998,
+      "rgb_only": 2310,
+      "clahe_only": 900,
+      "neither": 6792
+    },
+    "correct": {
+      "both": 40216,
+      "rgb_only": 2348,
+      "clahe_only": 970,
+      "neither": 6466
+    },
+    "eligible_correct": {
+      "both": 39745,
+      "rgb_only": 2362,
+      "clahe_only": 978,
+      "neither": 6915
+    },
+    "rgb": {
+      "contrast_ms": {
+        "n": 50000,
+        "median": 0.000200001522898674,
+        "p95": 0.000300002284348011
+      },
+      "detector_ms": {
+        "n": 50000,
+        "median": 30.334299997775815,
+        "p95": 37.02609999891138
+      },
+      "roi_ms": {
+        "n": 50000,
+        "median": 0.0518000015290454,
+        "p95": 0.06929999653948471
+      },
+      "prediction_ms": {
+        "n": 50000,
+        "median": 4.703500002506189,
+        "p95": 10.361170000760453
+      },
+      "total_ms": {
+        "n": 50000,
+        "median": 35.04599999723723,
+        "p95": 47.40832500065153
+      },
+      "roi_rectangular": 691,
+      "roi_touches_border": 1345,
+      "roi_adjusted": 1302,
+      "ambiguous": 0
+    },
+    "clahe": {
+      "contrast_ms": {
+        "n": 50000,
+        "median": 10.480500000994653,
+        "p95": 19.594440000582832
+      },
+      "detector_ms": {
+        "n": 50000,
+        "median": 30.500949997076532,
+        "p95": 36.90684499997587
+      },
+      "roi_ms": {
+        "n": 50000,
+        "median": 0.05149999924469739,
+        "p95": 0.06920000305399299
+      },
+      "prediction_ms": {
+        "n": 50000,
+        "median": 4.678599998442223,
+        "p95": 10.13218500374932
+      },
+      "total_ms": {
+        "n": 50000,
+        "median": 45.47095000452828,
+        "p95": 66.79311499829053
+      },
+      "roi_rectangular": 697,
+      "roi_touches_border": 1310,
+      "roi_adjusted": 1275,
+      "ambiguous": 0
+    },
+    "geometry_common": {
+      "localization_iou": {
+        "n": 39998,
+        "median": -0.0014169046336967028,
+        "p95": 0.02814439648016301
+      },
+      "crop_iou": {
+        "n": 39998,
+        "median": 0.0,
+        "p95": 0.05146124876342748
+      },
+      "coverage": {
+        "n": 39998,
+        "median": 0.0,
+        "p95": 0.012238692551858632
+      },
+      "points_inside": {
+        "n": 39998,
+        "median": 0.0,
+        "p95": 0.0
+      }
+    },
+    "reference_reconstructed_correct": 49862,
+    "reference_historical_correct": 49857
+  }
+}

@@ -1,0 +1,543 @@
+{
+  "experiment": "resnet18_roi_raw",
+  "model": {
+    "architecture": "resnet18",
+    "training_mode": "partial_finetuning",
+    "pretrained": true,
+    "num_classes": 10,
+    "parameters": 11181642,
+    "trainable_parameters": 8398858
+  },
+  "data": {
+    "class_names": [
+      "dislike",
+      "fist",
+      "like",
+      "palm",
+      "peace",
+      "peace_inverted",
+      "rock",
+      "stop",
+      "two_up",
+      "two_up_inverted"
+    ],
+    "image_size": 224,
+    "imagenet_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "imagenet_std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "train_dir": "dataset/imagefolder_roi_raw/train",
+    "val_dir": "dataset/imagefolder_roi_raw/val",
+    "batch_size": 32,
+    "num_workers": 4,
+    "pin_memory": true,
+    "persistent_workers": true,
+    "prefetch_factor": 2,
+    "train_samples": 231900,
+    "val_samples": 30000,
+    "max_samples_per_class": null,
+    "max_train_samples_per_class": null,
+    "max_val_samples_per_class": null,
+    "subset_seed": 42,
+    "subset_strategy": "full_dataset"
+  },
+  "performance": {
+    "deterministic": false,
+    "mixed_precision": {
+      "enabled": false,
+      "dtype": "float16",
+      "grad_scaler": true
+    }
+  },
+  "training_protocol": [
+    {
+      "optimizer": "AdamW",
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "scheduler": "ReduceLROnPlateau",
+      "mixed_precision": {
+        "enabled": false,
+        "dtype": "float16",
+        "grad_scaler": true
+      },
+      "early_stopping": {
+        "monitor": "val_loss",
+        "mode": "min",
+        "patience": 7
+      },
+      "name": "classifier_only",
+      "training_mode": "classifier_only",
+      "epochs": 5,
+      "learning_rate_multiplier": 1.0
+    },
+    {
+      "optimizer": "AdamW",
+      "learning_rate": 0.0001,
+      "weight_decay": 0.0001,
+      "scheduler": "ReduceLROnPlateau",
+      "mixed_precision": {
+        "enabled": false,
+        "dtype": "float16",
+        "grad_scaler": true
+      },
+      "early_stopping": {
+        "monitor": "val_loss",
+        "mode": "min",
+        "patience": 7
+      },
+      "name": "partial_finetuning",
+      "training_mode": "partial_finetuning",
+      "epochs": 25,
+      "learning_rate_multiplier": 0.1
+    }
+  ],
+  "early_stopping": {
+    "monitor": "val_loss",
+    "mode": "min",
+    "stopped_early": true,
+    "stopped_stages": [
+      "partial_finetuning"
+    ]
+  },
+  "best_epoch": 12,
+  "best_score": 0.009379802067015358,
+  "best_validation_metrics": {
+    "accuracy": 0.998,
+    "precision_macro": 0.9980014277981336,
+    "recall_macro": 0.998,
+    "f1_macro": 0.9980002099589955,
+    "per_class": [
+      {
+        "class_id": 0,
+        "class_name": "dislike",
+        "precision": 0.9996663329996663,
+        "recall": 0.9986666666666667,
+        "f1_score": 0.9991662497915625,
+        "support": 3000
+      },
+      {
+        "class_id": 1,
+        "class_name": "fist",
+        "precision": 0.9990003332222592,
+        "recall": 0.9993333333333333,
+        "f1_score": 0.9991668055324111,
+        "support": 3000
+      },
+      {
+        "class_id": 2,
+        "class_name": "like",
+        "precision": 0.9996664442961974,
+        "recall": 0.999,
+        "f1_score": 0.9993331110370124,
+        "support": 3000
+      },
+      {
+        "class_id": 3,
+        "class_name": "palm",
+        "precision": 0.9979973297730307,
+        "recall": 0.9966666666666667,
+        "f1_score": 0.9973315543695797,
+        "support": 3000
+      },
+      {
+        "class_id": 4,
+        "class_name": "peace",
+        "precision": 0.9969979986657772,
+        "recall": 0.9963333333333333,
+        "f1_score": 0.9966655551850617,
+        "support": 3000
+      },
+      {
+        "class_id": 5,
+        "class_name": "peace_inverted",
+        "precision": 0.9983316649983317,
+        "recall": 0.9973333333333333,
+        "f1_score": 0.9978322494580623,
+        "support": 3000
+      },
+      {
+        "class_id": 6,
+        "class_name": "rock",
+        "precision": 0.9993322203672788,
+        "recall": 0.9976666666666667,
+        "f1_score": 0.9984987489574646,
+        "support": 3000
+      },
+      {
+        "class_id": 7,
+        "class_name": "stop",
+        "precision": 0.9963394342762063,
+        "recall": 0.998,
+        "f1_score": 0.9971690258118235,
+        "support": 3000
+      },
+      {
+        "class_id": 8,
+        "class_name": "two_up",
+        "precision": 0.9963394342762063,
+        "recall": 0.998,
+        "f1_score": 0.9971690258118235,
+        "support": 3000
+      },
+      {
+        "class_id": 9,
+        "class_name": "two_up_inverted",
+        "precision": 0.996343085106383,
+        "recall": 0.999,
+        "f1_score": 0.9976697736351532,
+        "support": 3000
+      }
+    ],
+    "confusion_matrix": [
+      [
+        2996,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        2998,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2997,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        2990,
+        1,
+        0,
+        0,
+        9,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2989,
+        4,
+        1,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        2992,
+        0,
+        0,
+        0,
+        6
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        3,
+        0,
+        2993,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        2994,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        0,
+        2994,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        2997
+      ]
+    ],
+    "support": 30000,
+    "loss": 0.009379802067015358
+  },
+  "final_epoch": 19,
+  "final_validation_metrics": {
+    "accuracy": 0.9978666666666667,
+    "precision_macro": 0.9978678039149724,
+    "recall_macro": 0.9978666666666667,
+    "f1_macro": 0.9978665368483381,
+    "per_class": [
+      {
+        "class_id": 0,
+        "class_name": "dislike",
+        "precision": 1.0,
+        "recall": 0.999,
+        "f1_score": 0.9994997498749374,
+        "support": 3000
+      },
+      {
+        "class_id": 1,
+        "class_name": "fist",
+        "precision": 0.9986684420772304,
+        "recall": 1.0,
+        "f1_score": 0.999333777481679,
+        "support": 3000
+      },
+      {
+        "class_id": 2,
+        "class_name": "like",
+        "precision": 0.9993335554815062,
+        "recall": 0.9996666666666667,
+        "f1_score": 0.9995000833194468,
+        "support": 3000
+      },
+      {
+        "class_id": 3,
+        "class_name": "palm",
+        "precision": 0.9976666666666667,
+        "recall": 0.9976666666666667,
+        "f1_score": 0.9976666666666667,
+        "support": 3000
+      },
+      {
+        "class_id": 4,
+        "class_name": "peace",
+        "precision": 0.9959973315543695,
+        "recall": 0.9953333333333333,
+        "f1_score": 0.9956652217405801,
+        "support": 3000
+      },
+      {
+        "class_id": 5,
+        "class_name": "peace_inverted",
+        "precision": 0.9983322214809873,
+        "recall": 0.9976666666666667,
+        "f1_score": 0.9979993331110371,
+        "support": 3000
+      },
+      {
+        "class_id": 6,
+        "class_name": "rock",
+        "precision": 0.9986617597858816,
+        "recall": 0.995,
+        "f1_score": 0.9968275171147102,
+        "support": 3000
+      },
+      {
+        "class_id": 7,
+        "class_name": "stop",
+        "precision": 0.9973333333333333,
+        "recall": 0.9973333333333333,
+        "f1_score": 0.9973333333333333,
+        "support": 3000
+      },
+      {
+        "class_id": 8,
+        "class_name": "two_up",
+        "precision": 0.9950149551345963,
+        "recall": 0.998,
+        "f1_score": 0.9965052421367948,
+        "support": 3000
+      },
+      {
+        "class_id": 9,
+        "class_name": "two_up_inverted",
+        "precision": 0.9976697736351531,
+        "recall": 0.999,
+        "f1_score": 0.9983344437041972,
+        "support": 3000
+      }
+    ],
+    "confusion_matrix": [
+      [
+        2997,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        3000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2999,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2993,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2986,
+        4,
+        2,
+        0,
+        8,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        2,
+        2993,
+        0,
+        0,
+        0,
+        4
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        8,
+        0,
+        2985,
+        1,
+        5,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        6,
+        0,
+        0,
+        0,
+        2992,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        1,
+        0,
+        2994,
+        2
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        2997
+      ]
+    ],
+    "support": 30000,
+    "loss": 0.0105376576721571
+  },
+  "outputs": {
+    "run_dir": "runs/resnet18_roi_raw",
+    "checkpoint_dir": "checkpoints/resnet18_roi_raw",
+    "history_path": "runs/resnet18_roi_raw/training_history.csv",
+    "metrics_path": "runs/resnet18_roi_raw/metrics.json",
+    "best_checkpoint_path": "checkpoints/resnet18_roi_raw/best_model.pth",
+    "last_checkpoint_path": "checkpoints/resnet18_roi_raw/last_model.pth"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "origen": "https://github.com/Hiro-Alter/tg-ml-rocm",
+  "revision": "2616406568ab052e00cc2b018ee796ba557f16df",
+  "archivos": [
+    {
+      "aerovis": "models/resnet18_roi_raw/labels.txt",
+      "origen": "models/resnet18_roi_raw/labels.txt",
+      "bytes": 77,
+      "sha256": "2a8e3a57d624c76988009c95dea758f7b2c47e5f8c3ecd3ccac9ce3a23bcc658"
+    },
+    {
+      "aerovis": "models/resnet18_roi_raw/metadata.json",
+      "origen": "models/resnet18_roi_raw/metadata.json",
+      "bytes": 891,
+      "sha256": "4ce7f3929b1ea3852c2a591f82eee18ce2a6b9aff65e7db78f24ad59e228044f"
+    },
+    {
+      "aerovis": "models/resnet18_roi_raw/model_torchscript.pt",
+      "origen": "models/resnet18_roi_raw/model_torchscript.pt",
+      "bytes": 44898809,
+      "sha256": "ace9bb703816b90f68df2c74992745311fccbbd4f9de84ef4366dc318a5372d5"
+    },
+    {
+      "aerovis": "tests_future/evidencia/oe2_resnet18/configs/resnet18_finetuning.yaml",
+      "origen": "configs/resnet18_finetuning.yaml",
+      "bytes": 958,
+      "sha256": "cf57754483e2331ac8e6395ab207ad56d8eb93b11651cd6d967d1a3eed3f3bc8"
+    },
+    {
+      "aerovis": "tests_future/evidencia/oe2_resnet18/configs/resnet18_roi_raw.yaml",
+      "origen": "configs/resnet18_roi_raw.yaml",
+      "bytes": 1022,
+      "sha256": "c587df27bab7eb3462a0081890ba053c253784eea4aba39082f7a40a862291c0"
+    },
+    {
+      "aerovis": "tests_future/evidencia/oe2_resnet18/runs/resnet18_roi_raw/mcnemar/mcnemar.json",
+      "origen": "runs/resnet18_roi_raw/mcnemar/mcnemar.json",
+      "bytes": 1124,
+      "sha256": "b4b0680af858a6c074209a4023360f0a80a90efc5d7aea479f54ae14a22ff35f"
+    },
+    {
+      "aerovis": "tests_future/evidencia/oe2_resnet18/runs/resnet18_roi_raw/mcnemar/paired_predictions.csv",
+      "origen": "runs/resnet18_roi_raw/mcnemar/paired_predictions.csv",
+      "bytes": 2976413,
+      "sha256": "cfa80dd49c86d24ece955e692835ecaf1996a74b269bd3f5a63e992a219dfef8"
+    },
+    {
+      "aerovis": "tests_future/evidencia/oe2_resnet18/runs/resnet18_roi_raw/metrics.json",
+      "origen": "runs/resnet18_roi_raw/metrics.json",
+      "bytes": 10232,
+      "sha256": "05ffec51fccbdac63ce30c1aa226617d433147a404a2ad2e2024c320eb2af902"
+    },
+    {
+      "aerovis": "tests_future/evidencia/oe2_resnet18/runs/resnet18_roi_raw/test_evaluation/confusion_matrix.csv",
+      "origen": "runs/resnet18_roi_raw/test_evaluation/confusion_matrix.csv",
+      "bytes": 415,
+      "sha256": "57ec72bfebdb6ce8fbe29f65e7a936b1713fa7526824193b8a4c8e6b382e4352"
+    },
+    {
+      "aerovis": "tests_future/evidencia/oe2_resnet18/runs/resnet18_roi_raw/test_evaluation/metrics.json",
+      "origen": "runs/resnet18_roi_raw/test_evaluation/metrics.json",
+      "bytes": 3751,
+      "sha256": "59b7cb17e55e622840f4e3aa603b1ea8174214fe74f14290f3ee09615033491f"
+    },
+    {
+      "aerovis": "tests_future/evidencia/oe2_resnet18/runs/resnet18_roi_raw/test_evaluation/per_class_metrics.csv",
+      "origen": "runs/resnet18_roi_raw/test_evaluation/per_class_metrics.csv",
+      "bytes": 658,
+      "sha256": "4601e799f189e0720fa28fb742af151f283ad65543f79948fa05004e3a5a9ade"
+    },
+    {
+      "aerovis": "tests_future/evidencia/oe2_resnet18/runs/resnet18_roi_raw/training_history.csv",
+      "origen": "runs/resnet18_roi_raw/training_history.csv",
+      "bytes": 5116,
+      "sha256": "6714993c49c585e9f5043b51b815a728b7b9d2a54d5a544959b2f81506873144"
+    },
+    {
+      "aerovis": "tests_future/evidencia/oe2_resnet18/runs/resnet18_two_stage/metrics.json",
+      "origen": "runs/resnet18_two_stage/metrics.json",
+      "bytes": 10301,
+      "sha256": "bb610cf0f5fad71f97089544975ec358ef84b3a317342bd135590892c2344fae"
+    },
+    {
+      "aerovis": "tests_future/evidencia/oe2_resnet18/runs/resnet18_two_stage/test_evaluation/confusion_matrix.csv",
+      "origen": "runs/resnet18_two_stage/test_evaluation/confusion_matrix.csv",
+      "bytes": 417,
+      "sha256": "215535aa3d35f9b981dd53058a97bdca8cd120eb895d9fe85b0aec53757b90ec"
+    },
+    {
+      "aerovis": "tests_future/evidencia/oe2_resnet18/runs/resnet18_two_stage/test_evaluation/metrics.json",
+      "origen": "runs/resnet18_two_stage/test_evaluation/metrics.json",
+      "bytes": 3724,
+      "sha256": "ac2ad9bdc7d15f390e8c0787b331dad31c2766b70ffe7f6c2eda3dab896d19c0"
+    },
+    {
+      "aerovis": "tests_future/evidencia/oe2_resnet18/runs/resnet18_two_stage/test_evaluation/per_class_metrics.csv",
+      "origen": "runs/resnet18_two_stage/test_evaluation/per_class_metrics.csv",
+      "bytes": 637,
+      "sha256": "567e5cd7535d628965982ed3073dea460a34b8b620cd098cfe3ffcb0ae6c238b"
+    },
+    {
+      "aerovis": "tests_future/evidencia/oe2_resnet18/runs/resnet18_two_stage/training_history.csv",
+      "origen": "runs/resnet18_two_stage/training_history.csv",
+      "bytes": 5571,
+      "sha256": "35782197f1d75eba71b53ac946ace307056e3acf3ef19bd9865463002cc6567e"
+    }
+  ]
+}
